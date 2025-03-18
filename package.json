@@ -202,10 +202,10 @@
   },
   "devDependencies": {},
   "scripts": {
-  "dev": "vite",
-  "start": "vite",
-  "build": "vite build"
-},
+    "dev": "vite",
+    "start": "vite",
+    "build": "vite build"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC"
